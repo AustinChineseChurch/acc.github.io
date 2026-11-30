@@ -1,91 +1,5 @@
 [
 	{
-		"date": "11/22",
-		"day": "週日",
-		"book": "創世記",
-		"verses": [{
-				"verse": "38",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen38.html"
-			}],
-		"href": "https://drive.google.com/file/d/11lXRA70UoaTdia9_rVFzC2D4BYPK-AXn/view?usp=sharing"
-	},
-	{
-		"date": "11/23",
-		"day": "週一",
-		"book": "創世記",
-		"verses": [{
-				"verse": "39",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen39.html"
-			},
-			{
-				"verse": "40",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen40.html"
-			}],
-		"href": "https://drive.google.com/file/d/1WiiGc5VO3u2Tm1RWY3nKosjnmB75vzBk/view?usp=sharing"
-	},
-	{
-		"date": "11/24",
-		"day": "週二",
-		"book": "創世記",
-		"verses": [{
-				"verse": "41",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen41.html"
-			}],
-		"href": "https://drive.google.com/file/d/1uHUJohZO5G2eIA9l4MT6Es-ewxH-DRmL/view?usp=sharing"
-	},
-	{
-		"date": "11/25",
-		"day": "週三",
-		"book": "創世記",
-		"verses": [{
-				"verse": "42",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen42.html"
-			}],
-		"href": "https://drive.google.com/file/d/1Aerb9Kqj39T86pjCDP2oExlfea5A3Jq7/view?usp=sharing"
-	},
-	{
-		"date": "11/26",
-		"day": "週四",
-		"book": "創世記",
-		"verses": [{
-				"verse": "43",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen43.html"
-			},
-			{
-				"verse": "44",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen44.html"
-			}],
-		"href": "https://drive.google.com/file/d/1YxA2tgc5f96MMIGOFqu313-KJh3Al0V3/view?usp=sharing"
-	},
-	{
-		"date": "11/27",
-		"day": "週五",
-		"book": "創世記",
-		"verses": [{
-				"verse": "45",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen45.html"
-			},
-			{
-				"verse": "46",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen46.html"
-			}],
-		"href": "https://drive.google.com/file/d/11uDhp8GWt57hFphwzgB5Mb3fmUVlFJtX/view?usp=sharing"
-	},
-	{
-		"date": "11/28",
-		"day": "週六",
-		"book": "創世記",
-		"verses": [{
-				"verse": "47",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen47.html"
-			},
-			{
-				"verse": "48",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen48.html"
-			}],
-		"href": "https://drive.google.com/file/d/1dYDSsxnObA3KREosc6Xy8W79jvZECBZ0/view?usp=sharing"
-	},
-	{
 		"date": "11/29",
 		"day": "週日",
 		"book": "創世記",
@@ -98,6 +12,96 @@
 				"link": "http://www.bbintl.org/bible/b5niv/b5nivGen50.html"
 			}],
 		"href": "https://drive.google.com/file/d/12d06_nksNZDdUCdiry9QbR_0PigHpJqG/view?usp=sharing"
+	},
+	{
+		"date": "11/30",
+		"day": "週一",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "1",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo1.html"
+			},
+			{
+				"verse": "2",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo1.html"
+			}],
+		"href": "https://drive.google.com/file/d/16t1NmVv0m6XGdYy0QGyIKALowQXBoat1/view?usp=sharing"
+	},
+	{
+		"date": "12/1",
+		"day": "週二",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "3",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo3.html"
+			},
+			{
+				"verse": "4",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo4.html"
+			}],
+		"href": "https://drive.google.com/file/d/1dIknIT3qU_T__GUEm7YUTIiy6hgaBaL8/view?usp=sharing"
+	},
+	{
+		"date": "12/2",
+		"day": "週三",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "5",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo5.html"
+			},
+			{
+				"verse": "6",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo6.html"
+			}],
+		"href": "https://drive.google.com/file/d/1K2hTEd9FJ5GfwX3YNDheo-Eafqm-69w2/view?usp=sharing"
+	},
+	{
+		"date": "12/3",
+		"day": "週四",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "7",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo7.html"
+			},
+			{
+				"verse": "8",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo8.html"
+			}],
+		"href": "https://drive.google.com/file/d/1gTbv4--rEbAzXWmqqpICZREOFldRnAMY/view?usp=sharing"
+	},
+	{
+		"date": "12/4",
+		"day": "週五",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "9",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo9.html"
+			}],
+		"href": "https://drive.google.com/file/d/1G2IhbLj3zvnPH7JOdroVcS2xMwyHk9uL/view?usp=sharing"
+	},
+	{
+		"date": "12/5",
+		"day": "週六",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "10",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo10.html"
+			},
+			{
+				"verse": "11",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo11.html"
+			}],
+		"href": "https://drive.google.com/file/d/129-rXiLgbXHTKGsC0BmRoAc-ENEihcdT/view?usp=sharing"
+	},
+	{
+		"date": "12/6",
+		"day": "週日",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "12",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo12.html"
+			}],
+		"href": "https://drive.google.com/file/d/1XeVgH1q-nsEuuw0aloSrPgPbqZ3nxfHB/view?usp=sharing"
 	}]
 
 
