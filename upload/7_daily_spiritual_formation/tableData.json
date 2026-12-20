@@ -1,87 +1,5 @@
 [
 	{
-		"date": "12/13",
-		"day": "週日",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "25",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo25.html"
-			}],
-		"href": "https://drive.google.com/file/d/106kBtqJizSz0rChrneQXR8-zBuhs3E0u/view?usp=sharing"
-	},
-	{
-		"date": "12/14",
-		"day": "週一",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "26",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo26.html"
-			},
-			{
-				"verse": "27",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo27.html"
-			}],
-		"href": "https://drive.google.com/file/d/10HP5IF2DygLRfZCu4V9Kc8mSGrENiPm7/view?usp=sharing"
-	},
-	{
-		"date": "12/15",
-		"day": "週二",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "28",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo28.html"
-			}],
-		"href": "https://drive.google.com/file/d/1BZluvKmRdEGSJbHqqraE-GmtzOI6iuef/view?usp=sharing"
-	},
-	{
-		"date": "12/16",
-		"day": "週三",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "29",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo29.html"
-			}],
-		"href": "https://drive.google.com/file/d/1uB7vFr0hQKmKWj8L1OU7_EMFXXnjz51-/view?usp=sharing"
-	},
-	{
-		"date": "12/17",
-		"day": "週四",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "30",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo30.html"
-			},
-			{
-				"verse": "31",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo31.html"
-			}],
-		"href": "https://drive.google.com/file/d/191tDP8YvSTMvUbYJrOuhKAayoPBrbvaZ/view?usp=sharing"
-	},
-	{
-		"date": "12/18",
-		"day": "週五",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "32",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo32.html"
-			}],
-		"href": "https://drive.google.com/file/d/1_ZAYjT2GWU-VugStGnyLijKpv9no9shZ/view?usp=sharing"
-	},
-	{
-		"date": "12/19",
-		"day": "週六",
-		"book": "出埃及記",
-		"verses": [{
-				"verse": "33",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo33.html"
-			},
-			{
-				"verse": "34",
-				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo34.html"
-			}],
-		"href": "https://drive.google.com/file/d/1HswyoF5Gs5SVLCnL9iRjAAmCEsbtkwFA/view?usp=sharing"
-	},
-	{
 		"date": "12/20",
 		"day": "週日",
 		"book": "出埃及記",
@@ -94,6 +12,92 @@
 				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo36.html"
 			}],
 		"href": "https://drive.google.com/file/d/1iiBKOnFYGKluqnuS4jOzHOZada6KV6_V/view?usp=sharing"
+	},
+	{
+		"date": "12/21",
+		"day": "週一",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "37",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo37.html"
+			},
+			{
+				"verse": "38",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo38.html"
+			}],
+		"href": "https://drive.google.com/file/d/1VtCi7bo0NzxRF303oUN3Da6bdntYEf3m/view?usp=sharing"
+	},
+	{
+		"date": "12/22",
+		"day": "週二",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "39",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo39.html"
+			}],
+		"href": "https://drive.google.com/file/d/1TvifCm_HGgkRzqocrmdNKc4qCO1d_IzX/view?usp=sharing"
+	},
+	{
+		"date": "12/23",
+		"day": "週三",
+		"book": "出埃及記",
+		"verses": [{
+				"verse": "40",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivExo40.html"
+			}],
+		"href": "https://drive.google.com/file/d/1WosEv3VwEwO3LID7Kzznl518jYUqv6tu/view?usp=sharing"
+	},
+	{
+		"date": "12/24",
+		"day": "週四",
+		"book": "馬太福音",
+		"verses": [{
+				"verse": "1",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat1.html"
+			},
+			{
+				"verse": "2",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat2.html"
+			}],
+		"href": "https://drive.google.com/file/d/1yenWAko5Bf2lhCZHACwanCvaqm1Uf1Ka/view?usp=sharing"
+	},
+	{
+		"date": "12/25",
+		"day": "週五",
+		"book": "馬太福音",
+		"verses": [{
+				"verse": "3",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat3.html"
+			},
+			{
+				"verse": "4",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat4.html"
+			}],
+		"href": "https://drive.google.com/file/d/1Sg2wv-0b4kDzCysWrX5PmTFsknHA329t/view?usp=sharing"
+	},
+	{
+		"date": "12/26",
+		"day": "週六",
+		"book": "馬太福音",
+		"verses": [{
+				"verse": "5",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat5.html"
+			}],
+		"href": "https://drive.google.com/file/d/1Ptkolgjw8ME3tBO6I93P7V8Awhwo3oNH/view?usp=sharing"
+	},
+	{
+		"date": "12/27",
+		"day": "週日",
+		"book": "馬太福音",
+		"verses": [{
+				"verse": "6",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat6.html"
+			},
+			{
+				"verse": "7",
+				"link": "http://www.bbintl.org/bible/b5niv/b5nivMat7.html"
+			}],
+		"href": "https://drive.google.com/file/d/1KUb_VaGaXRAS4WOnOxRh9jgK00RW2TYr/view?usp=sharing"
 	}]
 
 
